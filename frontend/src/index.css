@@ -1,0 +1,93 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #1c2534;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f5f7fb;
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.cat-fact-card {
+  width: min(100%, 600px);
+  padding: clamp(28px, 6vw, 48px);
+  border: 1px solid #e8ebf2;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 24px 80px rgba(37, 51, 91, 0.09);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: clamp(36px, 8vw, 52px);
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.cat-fact {
+  min-height: 52px;
+  margin: 0;
+  color: #2a3550;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.fact-button {
+  margin-top: 24px;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #526cf4;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.fact-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #4058df;
+}
+
+.fact-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.error-message {
+  margin: 16px 0 0;
+  color: #b42338;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 16px;
+  }
+}
