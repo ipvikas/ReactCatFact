@@ -1,4 +1,6 @@
 # ReactCatFact
+deployed over: https://react-cat-fact.vercel.app/
+
 
 A minimal React app that displays a cat fact from the public
 <https://catfact.ninja/fact> API. The page loads a fact when it opens; click
